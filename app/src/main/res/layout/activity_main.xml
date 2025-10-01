@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap to log your emotion"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- 3x3 grid of emoji buttons -->
+        <GridLayout
+            android:id="@+id/grid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:useDefaultMargins="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHappy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="😀 Happy"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSad"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="😢 Sad"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAngry"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="😡 Angry"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCool"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="😎 Cool"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSleepy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="😴 Sleepy"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLove"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="😍 Love"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGrateful"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="🙏 Grateful"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnExcited"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="🤩 Excited"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAnxious"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="😬 Anxious"/>
+
+        </GridLayout>
+
+        <!-- This is the button your MainActivity looks for -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Daily Summary"
+            app:cornerRadius="24dp"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
